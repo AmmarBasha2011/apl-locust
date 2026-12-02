@@ -24,7 +24,7 @@ pip install locust
 
 ## الكلمات اللي بتضيفها
 
-**432 عنصراً عربياً** (الدوال: 377، الثوابت: 55).
+**429 عنصراً عربياً** (الدوال: 374، الثوابت: 55).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -85,7 +85,6 @@ pip install locust
 | `لوكست_إحصاءات_رتّب_إحصاءات` | `locust.stats.sort_stats` | دالة |
 | `لوكست_إحصاءات_ريسيز_هاندلير` | `locust.stats.resize_handler` | دالة |
 | `لوكست_إحصاءات_ريكويست_إحصاءات` | `locust.stats.RequestStats` | دالة |
-| `لوكست_إحصاءات_ريكويست_إحصاءات_اديتيون_خطأ` | `locust.stats.RequestStatsAdditionError` | دالة |
 | `لوكست_إحصاءات_ريكويست_إحصاءات_امسح_كل` | `locust.stats.RequestStats.clear_all` | دالة |
 | `لوكست_إحصاءات_ريكويست_إحصاءات_جلب` | `locust.stats.RequestStats.get` | دالة |
 | `لوكست_إحصاءات_ريكويست_إحصاءات_ريسيت_كل` | `locust.stats.RequestStats.reset_all` | دالة |
@@ -380,8 +379,6 @@ pip install locust
 | `لوكست_ويب_ويب_UI_بدء_سيرفير` | `locust.web.WebUI.start_server` | دالة |
 | `لوكست_ويب_ويب_UI_حدّث_تيمبلات_ارجس` | `locust.web.WebUI.update_template_args` | دالة |
 | `لوكست_ويب_ينبوت_فيلد` | `locust.web.InputField` | دالة |
-| `لوكست_يفينت_ديبريكاتيد_يفينت_هوك` | `locust.event.DeprecatedEventHook` | دالة |
-| `لوكست_يفينت_ديبريكاتيد_يفينت_هوك_أضف_ليستينير` | `locust.event.DeprecatedEventHook.add_listener` | دالة |
 | `لوكست_يفينت_يفينت_هوك` | `locust.event.EventHook` | دالة |
 | `لوكست_يفينت_يفينت_هوك_أضف_ليستينير` | `locust.event.EventHook.add_listener` | دالة |
 | `لوكست_يفينت_يفينت_هوك_احذف_ليستينير` | `locust.event.EventHook.remove_listener` | دالة |
